@@ -10,8 +10,6 @@ Akkagen is a traffic generation tool built using the Akka framework. The tool ca
 - Simulate mulitple REST servers that can take in requests and validate the pre-specified request bodies and repsond with pre-specified custom repsonses.
 - Generate REST client call throughput statistics
 
-# Architecture
-
 # Usage
 
 # Footprint
