@@ -17,8 +17,8 @@ Akkagen is a traffic generation tool built using the Akka framework. The tool ca
 # TODO
 1. Metrics calculations for tx-rest
 1. Metrics calculations for rx-rest
-1. Support for tx->rx session and metrics calculation
 1. Dockerize
+1. Support for tx->rx session and metrics calculation
 1. Unit tests
 1. Akkagen UI
 1. Authentication support for tx-rest
